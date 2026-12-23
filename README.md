@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mohamed Maher 👋
 
-<!--
-**Mohamedmaher99/Mohamedmaher99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer from Egypt building practical web apps with **JavaScript, React & Tailwind CSS**. I like turning real workplace needs into working tools.
 
-Here are some ideas to get you started:
+## 🔭 Currently working on
+- **WorkBoard** — a team task-management system for a Preventive Maintenance department (List / Board / Dashboard / Gantt / Meeting / Weekly Report, realtime sync, Gmail login, notifications), built with HTML, CSS, JavaScript, Supabase and deployed on Vercel.
+- Learning **data analysis** with Excel & Power BI through practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+JavaScript · React · React Router · Tailwind CSS · Bootstrap · HTML/CSS · REST APIs · Supabase · Git & GitHub · Excel
+
+## 📌 Featured projects
+- **ogani** — multi-page organic grocery store (React + Tailwind CSS)
+- **dashboard** — admin dashboard UI (React + Tailwind CSS)
+- **fake-store** — e-commerce store front end (React + React Router)
+- **pato** — Arabic RTL restaurant landing page (Bootstrap)
+- **todo** — to-do list app (HTML/CSS/JavaScript)
